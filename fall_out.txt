@@ -1,0 +1,220 @@
+Late-Time Effects Output File
+HOB must be at least 174.340 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              174.340
+HOB must be at least 279.581 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  279.581
+HOB must be at least 639.042 m for there to be zero mass loading in the cloud stem
+Since HOB is less than H_mls, there will be mass loading in the cloud stem
+H_mls (m)                  639.042
+H_cs (km)                  23.125
+dH_ct (km) >= 2 kt     1.087
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.122
+D_cloud (km)  t (min) = 3.0      1.544
+D_cloud (km)  t (min) = 4.0      1.936
+D_cloud (km)  t (min) = 5.0      2.308
+D_cloud (km)  t (min) = 6.0      2.664
+D_cloud (km)  t (min) = 7.0      3.007
+D_cloud (km)  t (min) = 8.0      3.341
+D_cloud (km)  t (min) = 9.0      3.665
+D_cloud (km)  t (min) = 10.0      3.982
+Late-Time Effects Output File
+HOB must be at least 174.340 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              174.340
+HOB must be at least 279.581 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  279.581
+HOB must be at least 639.042 m for there to be zero mass loading in the cloud stem
+Since HOB is less than H_mls, there will be mass loading in the cloud stem
+H_mls (m)                  639.042
+H_cs (km)                  23.125
+dH_ct (km) >= 2 kt     1.087
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.122
+D_cloud (km)  t (min) = 3.0      1.544
+D_cloud (km)  t (min) = 4.0      1.936
+D_cloud (km)  t (min) = 5.0      2.308
+D_cloud (km)  t (min) = 6.0      2.664
+D_cloud (km)  t (min) = 7.0      3.007
+D_cloud (km)  t (min) = 8.0      3.341
+D_cloud (km)  t (min) = 9.0      3.665
+D_cloud (km)  t (min) = 10.0      3.982
+Late-Time Effects Output File
+HOB must be at least 174.340 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              174.340
+HOB must be at least 279.581 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  279.581
+HOB must be at least 639.042 m for there to be zero mass loading in the cloud stem
+Since HOB is less than H_mls, there will be mass loading in the cloud stem
+H_mls (m)                  639.042
+H_cs (km)                  23.125
+dH_ct (km) >= 2 kt     1.087
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.122
+D_cloud (km)  t (min) = 3.0      1.544
+D_cloud (km)  t (min) = 4.0      1.936
+D_cloud (km)  t (min) = 5.0      2.308
+D_cloud (km)  t (min) = 6.0      2.664
+D_cloud (km)  t (min) = 7.0      3.007
+D_cloud (km)  t (min) = 8.0      3.341
+D_cloud (km)  t (min) = 9.0      3.665
+D_cloud (km)  t (min) = 10.0      3.982
+Late-Time Effects Output File
+HOB must be at least 174.340 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              174.340
+HOB must be at least 279.581 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  279.581
+HOB must be at least 639.042 m for there to be zero mass loading in the cloud stem
+Since HOB is less than H_mls, there will be mass loading in the cloud stem
+H_mls (m)                  639.042
+H_cs (km)                  23.125
+dH_ct (km) >= 2 kt     1.087
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.122
+D_cloud (km)  t (min) = 3.0      1.544
+D_cloud (km)  t (min) = 4.0      1.936
+D_cloud (km)  t (min) = 5.0      2.308
+D_cloud (km)  t (min) = 6.0      2.664
+D_cloud (km)  t (min) = 7.0      3.007
+D_cloud (km)  t (min) = 8.0      3.341
+D_cloud (km)  t (min) = 9.0      3.665
+D_cloud (km)  t (min) = 10.0      3.982
+Late-Time Effects Output File
+HOB must be at least 174.340 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              174.340
+HOB must be at least 279.581 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  279.581
+HOB must be at least 639.042 m for there to be zero mass loading in the cloud stem
+Since HOB is less than H_mls, there will be mass loading in the cloud stem
+H_mls (m)                  639.042
+H_cs (km)                  23.125
+dH_ct (km) >= 2 kt     1.087
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.122
+D_cloud (km)  t (min) = 3.0      1.544
+D_cloud (km)  t (min) = 4.0      1.936
+D_cloud (km)  t (min) = 5.0      2.308
+D_cloud (km)  t (min) = 6.0      2.664
+D_cloud (km)  t (min) = 7.0      3.007
+D_cloud (km)  t (min) = 8.0      3.341
+D_cloud (km)  t (min) = 9.0      3.665
+D_cloud (km)  t (min) = 10.0      3.982
+Late-Time Effects Output File
+HOB must be at least 181.844 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              181.844
+HOB must be at least 289.574 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  289.574
+HOB must be at least 661.884 m for there to be zero mass loading in the cloud stem
+Since HOB is less than H_mls, there will be mass loading in the cloud stem
+H_mls (m)                  661.884
+H_cs (km)                  25.125
+dH_ct (km) >= 2 kt     1.110
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.132
+D_cloud (km)  t (min) = 3.0      1.566
+D_cloud (km)  t (min) = 4.0      1.971
+D_cloud (km)  t (min) = 5.0      2.357
+D_cloud (km)  t (min) = 6.0      2.727
+D_cloud (km)  t (min) = 7.0      3.085
+D_cloud (km)  t (min) = 8.0      3.433
+D_cloud (km)  t (min) = 9.0      3.772
+D_cloud (km)  t (min) = 10.0      4.104
+Late-Time Effects Output File
+HOB must be at least 137.812 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              137.812
+HOB must be at least 229.835 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  229.835
+HOB must be at least 525.337 m for there to be zero mass loading in the cloud stem
+Since HOB is less than H_mls, there will be mass loading in the cloud stem
+H_mls (m)                  525.337
+H_cs (km)                  15.125
+dH_ct (km) >= 2 kt     0.966
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.066
+D_cloud (km)  t (min) = 3.0      1.425
+D_cloud (km)  t (min) = 4.0      1.750
+D_cloud (km)  t (min) = 5.0      2.052
+D_cloud (km)  t (min) = 6.0      2.337
+D_cloud (km)  t (min) = 7.0      2.609
+D_cloud (km)  t (min) = 8.0      2.871
+D_cloud (km)  t (min) = 9.0      3.123
+D_cloud (km)  t (min) = 10.0      3.367
+Late-Time Effects Output File
+HOB must be at least 137.812 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              137.812
+HOB must be at least 229.835 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  229.835
+HOB must be at least 525.337 m for there to be zero mass loading in the cloud stem
+Since HOB is greater than or equal to H_mls, there will be no mass loading in the cloud stem
+H_mls (m)                  525.337
+H_cs (km)                  22.615
+dH_ct (km) >= 2 kt     0.966
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.066
+D_cloud (km)  t (min) = 3.0      1.425
+D_cloud (km)  t (min) = 4.0      1.750
+D_cloud (km)  t (min) = 5.0      2.052
+D_cloud (km)  t (min) = 6.0      2.337
+D_cloud (km)  t (min) = 7.0      2.609
+D_cloud (km)  t (min) = 8.0      2.871
+D_cloud (km)  t (min) = 9.0      3.123
+D_cloud (km)  t (min) = 10.0      3.367
+Late-Time Effects Output File
+HOB must be at least 137.812 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              137.812
+HOB must be at least 229.835 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  229.835
+HOB must be at least 525.337 m for there to be zero mass loading in the cloud stem
+Since HOB is greater than or equal to H_mls, there will be no mass loading in the cloud stem
+H_mls (m)                  525.337
+H_cs (km)                  18.505
+dH_ct (km) >= 2 kt     0.966
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.066
+D_cloud (km)  t (min) = 3.0      1.425
+D_cloud (km)  t (min) = 4.0      1.750
+D_cloud (km)  t (min) = 5.0      2.052
+D_cloud (km)  t (min) = 6.0      2.337
+D_cloud (km)  t (min) = 7.0      2.609
+D_cloud (km)  t (min) = 8.0      2.871
+D_cloud (km)  t (min) = 9.0      3.123
+D_cloud (km)  t (min) = 10.0      3.367
+Late-Time Effects Output File
+HOB must be at least 137.812 m to avoid local fallout
+Since HOB is greater or equal to H_fallout, local fallout is avoided
+H_fallout (m)              137.812
+HOB must be at least 229.835 m for the fireball to not contact the surface
+Since HOB is greater than or equal to H_sfc, the fireball does not contact the ground
+H_sfc (m)                  229.835
+HOB must be at least 525.337 m for there to be zero mass loading in the cloud stem
+Since HOB is greater than or equal to H_mls, there will be no mass loading in the cloud stem
+H_mls (m)                  525.337
+H_cs (km)                  19.906
+dH_ct (km) >= 2 kt     0.966
+D_cloud (km)  t (min) = 1.0      0.650
+D_cloud (km)  t (min) = 2.0      1.066
+D_cloud (km)  t (min) = 3.0      1.425
+D_cloud (km)  t (min) = 4.0      1.750
+D_cloud (km)  t (min) = 5.0      2.052
+D_cloud (km)  t (min) = 6.0      2.337
+D_cloud (km)  t (min) = 7.0      2.609
+D_cloud (km)  t (min) = 8.0      2.871
+D_cloud (km)  t (min) = 9.0      3.123
+D_cloud (km)  t (min) = 10.0      3.367

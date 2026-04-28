@@ -1,0 +1,74 @@
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              0.8825
+no interpolation performed since altitude < 20000 ft; thermal partition is: 0.350
+shock partition is:     0.500
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              0.8825
+no interpolation performed since altitude < 20000 ft; thermal partition is: 0.350
+shock partition is:     0.500
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              0.8825
+no interpolation performed since altitude < 20000 ft; thermal partition is: 0.350
+shock partition is:     0.500
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              0.8825
+no interpolation performed since altitude < 20000 ft; thermal partition is: 0.350
+shock partition is:     0.500
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              0.8825
+no interpolation performed since altitude < 20000 ft; thermal partition is: 0.350
+shock partition is:     0.500
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              1.0000
+no interpolation performed since altitude < 20000 ft; thermal partition is: 0.350
+shock partition is:     0.500
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              1.0000
+no interpolation performed since altitude < 20000 ft; thermal partition is: 0.350
+shock partition is:     0.500
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              0.0498
+indexa on partition table is: 25
+indexb on partition table is: 30
+qa is: 0.8740157600000006 and qam is: 0.12598423999999941
+the log base 10 value of the yield is logy = : 1.0
+qy is: 0.0
+qym is: 1.0
+indexa on partition table is: 26
+indexb on partition table is: 31
+indexc on partition table is: 27
+indexd on partition table is: 32
+linear interpolation of partition through altitude 1 is: 0.3787401576
+linear interpolation of partition through altitude 2 is: 0.39
+thermal partition is: 0.379
+shock partition is:     0.471
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              0.6065
+no interpolation performed since altitude < 20000 ft; thermal partition is: 0.350
+shock partition is:     0.500
+Atmospheric Model Output File
+using continuous atmospheric model for scaling
+rhorat is:              0.3679
+indexa on partition table is: 0
+indexb on partition table is: 5
+qa is: 0.6246719199999999 and qam is: 0.37532808000000006
+the log base 10 value of the yield is logy = : 1.0
+qy is: 0.0
+qym is: 1.0
+indexa on partition table is: 1
+indexb on partition table is: 6
+indexc on partition table is: 2
+indexd on partition table is: 7
+linear interpolation of partition through altitude 1 is: 0.36
+linear interpolation of partition through altitude 2 is: 0.39
+thermal partition is: 0.360
+shock partition is:     0.490

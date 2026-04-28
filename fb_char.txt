@@ -1,0 +1,111 @@
+Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           152.629
+R_t_min (m)                 87.170
+t_min_phi (s)               0.011
+P_min (W)                   3.384e+12
+lambdamax_tmin (nm)         0.000R_breakaway (m)             106.541
+t_break_phi (s)             0.018
+Pbreakaway (W)              3.384e+12
+P2_max (W)                  8.671e+13
+t2_max (s)                  0.1296
+R_T2_phi (m)                233.750
+lambdamax_t2max (nm)        0.000Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           152.629
+R_t_min (m)                 87.170
+t_min_phi (s)               0.011
+P_min (W)                   3.384e+12
+lambdamax_tmin (nm)         580.000R_breakaway (m)             106.541
+t_break_phi (s)             0.018
+Pbreakaway (W)              3.384e+12
+P2_max (W)                  8.671e+13
+t2_max (s)                  0.1296
+R_T2_phi (m)                233.750
+lambdamax_t2max (nm)        362.500Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           152.629
+R_t_min (m)                 87.170
+t_min_phi (s)               0.011
+P_min (W)                   3.384e+12
+lambdamax_tmin (nm)         580.000R_breakaway (m)             106.541
+t_break_phi (s)             0.018
+Pbreakaway (W)              3.384e+12
+P2_max (W)                  8.671e+13
+t2_max (s)                  0.1296
+R_T2_phi (m)                233.750
+lambdamax_t2max (nm)        362.500Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           152.629
+R_t_min (m)                 87.170
+t_min_phi (s)               0.011
+P_min (W)                   3.384e+12
+lambdamax_tmin (nm)         580.000R_breakaway (m)             106.541
+t_break_phi (s)             0.018
+Pbreakaway (W)              3.384e+12
+P2_max (W)                  8.671e+13
+t2_max (s)                  0.1296
+R_T2_phi (m)                233.750
+lambdamax_t2max (nm)        362.500Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           152.629
+R_t_min (m)                 87.170
+t_min_phi (s)               0.011
+P_min (W)                   3.384e+12
+lambdamax_tmin (nm)         580.000R_breakaway (m)             106.541
+t_break_phi (s)             0.018
+Pbreakaway (W)              3.384e+12
+P2_max (W)                  8.671e+13
+t2_max (s)                  0.1296
+R_T2_phi (m)                233.750
+lambdamax_t2max (nm)        362.500Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           147.361
+R_t_min (m)                 90.922
+t_min_phi (s)               0.012
+P_min (W)                   3.682e+12
+lambdamax_tmin (nm)         580.000R_breakaway (m)             111.127
+t_break_phi (s)             0.020
+Pbreakaway (W)              3.682e+12
+P2_max (W)                  8.723e+13
+t2_max (s)                  0.1420
+R_T2_phi (m)                244.010
+lambdamax_t2max (nm)        362.500Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           185.664
+R_t_min (m)                 68.906
+t_min_phi (s)               0.009
+P_min (W)                   2.115e+12
+lambdamax_tmin (nm)         580.000R_breakaway (m)             84.219
+t_break_phi (s)             0.014
+Pbreakaway (W)              2.115e+12
+P2_max (W)                  5.795e+13
+t2_max (s)                  0.1047
+R_T2_phi (m)                188.027
+lambdamax_t2max (nm)        362.500Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           11139.813
+R_t_min (m)                 68.906
+t_min_phi (s)               0.002
+P_min (W)                   2.115e+12
+lambdamax_tmin (nm)         580.000R_breakaway (m)             84.219
+t_break_phi (s)             0.003
+Pbreakaway (W)              2.115e+12
+P2_max (W)                  2.235e+14
+t2_max (s)                  0.0355
+R_T2_phi (m)                222.424
+lambdamax_t2max (nm)        362.500Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           1856.636
+R_t_min (m)                 68.906
+t_min_phi (s)               0.007
+P_min (W)                   2.115e+12
+lambdamax_tmin (nm)         580.000R_breakaway (m)             84.219
+t_break_phi (s)             0.011
+Pbreakaway (W)              2.115e+12
+P2_max (W)                  7.257e+13
+t2_max (s)                  0.0874
+R_T2_phi (m)                193.366
+lambdamax_t2max (nm)        362.500Fireball Characteristics Output File
+SHOB (m/kT^(1/3))           3713.271
+R_t_min (m)                 68.906
+t_min_phi (s)               0.005
+P_min (W)                   2.115e+12
+lambdamax_tmin (nm)         580.000R_breakaway (m)             84.219
+t_break_phi (s)             0.009
+Pbreakaway (W)              2.115e+12
+P2_max (W)                  9.088e+13
+t2_max (s)                  0.0730
+R_T2_phi (m)                198.857
+lambdamax_t2max (nm)        362.500

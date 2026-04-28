@@ -1,0 +1,70 @@
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               87.170
+t_min_phi (s)             0.011
+R_breakaway (m)           106.541
+t_break_phi (s)           0.018
+t2_max (s)                0.1296
+R_T2_phi (m)              233.750
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               87.170
+t_min_phi (s)             0.011
+R_breakaway (m)           106.541
+t_break_phi (s)           0.018
+t2_max (s)                0.1296
+R_T2_phi (m)              233.750
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               87.170
+t_min_phi (s)             0.011
+R_breakaway (m)           106.541
+t_break_phi (s)           0.018
+t2_max (s)                0.1296
+R_T2_phi (m)              233.750
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               87.170
+t_min_phi (s)             0.011
+R_breakaway (m)           106.541
+t_break_phi (s)           0.018
+t2_max (s)                0.1296
+R_T2_phi (m)              233.750
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               87.170
+t_min_phi (s)             0.011
+R_breakaway (m)           106.541
+t_break_phi (s)           0.018
+t2_max (s)                0.1296
+R_T2_phi (m)              233.750
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               90.922
+t_min_phi (s)             0.012
+R_breakaway (m)           111.127
+t_break_phi (s)           0.020
+t2_max (s)                0.1420
+R_T2_phi (m)              244.010
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               68.906
+t_min_phi (s)             0.009
+R_breakaway (m)           84.219
+t_break_phi (s)           0.014
+t2_max (s)                0.1047
+R_T2_phi (m)              188.027
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               68.906
+t_min_phi (s)             0.002
+R_breakaway (m)           84.219
+t_break_phi (s)           0.003
+t2_max (s)                0.0355
+R_T2_phi (m)              222.424
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               68.906
+t_min_phi (s)             0.007
+R_breakaway (m)           84.219
+t_break_phi (s)           0.011
+t2_max (s)                0.0874
+R_T2_phi (m)              193.366
+Radius vs Time Outputs: 1) R_t_min, 2) t_min_phi, 3) R_breakaway, 4) t_break_phi, 5) t_max, 6) R_T2_phi
+R_t_min (m)               68.906
+t_min_phi (s)             0.005
+R_breakaway (m)           84.219
+t_break_phi (s)           0.009
+t2_max (s)                0.0730
+R_T2_phi (m)              198.857

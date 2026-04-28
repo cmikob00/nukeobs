@@ -1,0 +1,13 @@
+10.
+8000.
+8.
+5000
+8000
+1
+
+# Line 1 - Yield (kT)
+# Line 2 - HOB (m)
+# Line 3 - Altitude (km)
+# Line 4 - Temperature at thermal minimum (K) recommended ~3000 deg C from Glasstone and Dolan
+# Line 5 - Temperature at maximum of second thermal pulse (K) recommended ~7700 deg C
+# Line 6 - Time in min for which to start cloud diameter calculations

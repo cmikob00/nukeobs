@@ -1,0 +1,420 @@
+Nuclear Observables Output File
+Yield (kt)             18.0
+HOB (m)                400.0
+Alt (km)               1.0
+SHOB (m/kT^(1/3))      152.629
+SHOB regime            5
+R_t_min (m)            87.170
+t_min_phi (s)          0.011
+P_min (kt/s)           0.809
+P_min (W)              3.384e+12
+lambdamax_tmin (nm)    0.000R_breakaway (m)        106.541
+t_break_phi (s)        0.018
+Pbreakaway (kt/s)      1.208
+Pbreakaway (W)         3.384e+12
+P2_max (kt/s)          20.725
+P2_max (W)             8.671e+13
+t2_max (s)             0.130
+R_T2_phi (m)           233.750
+lambdamax_t2max (nm)   0.000P_T2 (kt/s)            38.115
+P_T2 (W)               1.595e+14
+Thermal Partition (f)  0.350
+Shock Partition        0.500
+Blast Yield (kt)       10.000
+Thermal Yield (kt)     7.000
+Initial Rad Yield (kt) 1.000
+Delayed Rad Yield (kt) 2.000
+Y_check (kt)           18.000
+H_fallout (m)          174.340
+H_sfc (m)              279.581
+H_mls (m)              639.042
+H_cs (km)              23.125
+dH_ct (km) >= 2 kt 1.087
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.122
+D_cloud (km)  t (min) = 3.0  1.544
+D_cloud (km)  t (min) = 4.0  1.936
+D_cloud (km)  t (min) = 5.0  2.308
+D_cloud (km)  t (min) = 6.0  2.664
+D_cloud (km)  t (min) = 7.0  3.007
+D_cloud (km)  t (min) = 8.0  3.341
+D_cloud (km)  t (min) = 9.0  3.665
+D_cloud (km)  t (min) = 10.0  3.982
+Nuclear Observables Output File
+Yield (kt)             18.0
+HOB (m)                400.0
+Alt (km)               1.0
+SHOB (m/kT^(1/3))      152.629
+SHOB regime            5
+R_t_min (m)            87.170
+t_min_phi (s)          0.011
+P_min (kt/s)           0.809
+P_min (W)              3.384e+12
+lambdamax_tmin (nm)    580.000R_breakaway (m)        106.541
+t_break_phi (s)        0.018
+Pbreakaway (kt/s)      1.208
+Pbreakaway (W)         3.384e+12
+P2_max (kt/s)          20.725
+P2_max (W)             8.671e+13
+t2_max (s)             0.130
+R_T2_phi (m)           233.750
+lambdamax_t2max (nm)   362.500P_T2 (kt/s)            38.115
+P_T2 (W)               1.595e+14
+Thermal Partition (f)  0.350
+Shock Partition        0.500
+Blast Yield (kt)       10.000
+Thermal Yield (kt)     7.000
+Initial Rad Yield (kt) 1.000
+Delayed Rad Yield (kt) 2.000
+Y_check (kt)           18.000
+H_fallout (m)          174.340
+H_sfc (m)              279.581
+H_mls (m)              639.042
+H_cs (km)              23.125
+dH_ct (km) >= 2 kt 1.087
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.122
+D_cloud (km)  t (min) = 3.0  1.544
+D_cloud (km)  t (min) = 4.0  1.936
+D_cloud (km)  t (min) = 5.0  2.308
+D_cloud (km)  t (min) = 6.0  2.664
+D_cloud (km)  t (min) = 7.0  3.007
+D_cloud (km)  t (min) = 8.0  3.341
+D_cloud (km)  t (min) = 9.0  3.665
+D_cloud (km)  t (min) = 10.0  3.982
+Nuclear Observables Output File
+Yield (kt)             18.0
+HOB (m)                400.0
+Alt (km)               1.0
+SHOB (m/kT^(1/3))      152.629
+SHOB regime            5
+R_t_min (m)            87.170
+t_min_phi (s)          0.011
+P_min (kt/s)           0.809
+P_min (W)              3.384e+12
+lambdamax_tmin (nm)    580.000R_breakaway (m)        106.541
+t_break_phi (s)        0.018
+Pbreakaway (kt/s)      1.208
+Pbreakaway (W)         3.384e+12
+P2_max (kt/s)          20.725
+P2_max (W)             8.671e+13
+t2_max (s)             0.130
+R_T2_phi (m)           233.750
+lambdamax_t2max (nm)   362.500P_T2 (kt/s)            38.115
+P_T2 (W)               1.595e+14
+Thermal Partition (f)  0.350
+Shock Partition        0.500
+Blast Yield (kt)       10.000
+Thermal Yield (kt)     7.000
+Initial Rad Yield (kt) 1.000
+Delayed Rad Yield (kt) 2.000
+Y_check (kt)           18.000
+H_fallout (m)          174.340
+H_sfc (m)              279.581
+H_mls (m)              639.042
+H_cs (km)              23.125
+dH_ct (km) >= 2 kt 1.087
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.122
+D_cloud (km)  t (min) = 3.0  1.544
+D_cloud (km)  t (min) = 4.0  1.936
+D_cloud (km)  t (min) = 5.0  2.308
+D_cloud (km)  t (min) = 6.0  2.664
+D_cloud (km)  t (min) = 7.0  3.007
+D_cloud (km)  t (min) = 8.0  3.341
+D_cloud (km)  t (min) = 9.0  3.665
+D_cloud (km)  t (min) = 10.0  3.982
+Nuclear Observables Output File
+Yield (kt)             18.0
+HOB (m)                400.0
+Alt (km)               1.0
+SHOB (m/kT^(1/3))      152.629
+SHOB regime            5
+R_t_min (m)            87.170
+t_min_phi (s)          0.011
+P_min (kt/s)           0.809
+P_min (W)              3.384e+12
+lambdamax_tmin (nm)    580.000R_breakaway (m)        106.541
+t_break_phi (s)        0.018
+Pbreakaway (kt/s)      1.208
+Pbreakaway (W)         3.384e+12
+P2_max (kt/s)          20.725
+P2_max (W)             8.671e+13
+t2_max (s)             0.130
+R_T2_phi (m)           233.750
+lambdamax_t2max (nm)   362.500P_T2 (kt/s)            38.115
+P_T2 (W)               1.595e+14
+Thermal Partition (f)  0.350
+Shock Partition        0.500
+Blast Yield (kt)       10.000
+Thermal Yield (kt)     7.000
+Initial Rad Yield (kt) 1.000
+Delayed Rad Yield (kt) 2.000
+Y_check (kt)           18.000
+H_fallout (m)          174.340
+H_sfc (m)              279.581
+H_mls (m)              639.042
+H_cs (km)              23.125
+dH_ct (km) >= 2 kt 1.087
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.122
+D_cloud (km)  t (min) = 3.0  1.544
+D_cloud (km)  t (min) = 4.0  1.936
+D_cloud (km)  t (min) = 5.0  2.308
+D_cloud (km)  t (min) = 6.0  2.664
+D_cloud (km)  t (min) = 7.0  3.007
+D_cloud (km)  t (min) = 8.0  3.341
+D_cloud (km)  t (min) = 9.0  3.665
+D_cloud (km)  t (min) = 10.0  3.982
+Nuclear Observables Output File
+Yield (kt)             18.0
+HOB (m)                400.0
+Alt (km)               1.0
+SHOB (m/kT^(1/3))      152.629
+SHOB regime            5
+R_t_min (m)            87.170
+t_min_phi (s)          0.011
+P_min (kt/s)           0.809
+P_min (W)              3.384e+12
+lambdamax_tmin (nm)    580.000R_breakaway (m)        106.541
+t_break_phi (s)        0.018
+Pbreakaway (kt/s)      1.208
+Pbreakaway (W)         3.384e+12
+P2_max (kt/s)          20.725
+P2_max (W)             8.671e+13
+t2_max (s)             0.130
+R_T2_phi (m)           233.750
+lambdamax_t2max (nm)   362.500P_T2 (kt/s)            38.115
+P_T2 (W)               1.595e+14
+Thermal Partition (f)  0.350
+Shock Partition        0.500
+Blast Yield (kt)       10.000
+Thermal Yield (kt)     7.000
+Initial Rad Yield (kt) 1.000
+Delayed Rad Yield (kt) 2.000
+Y_check (kt)           18.000
+H_fallout (m)          174.340
+H_sfc (m)              279.581
+H_mls (m)              639.042
+H_cs (km)              23.125
+dH_ct (km) >= 2 kt 1.087
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.122
+D_cloud (km)  t (min) = 3.0  1.544
+D_cloud (km)  t (min) = 4.0  1.936
+D_cloud (km)  t (min) = 5.0  2.308
+D_cloud (km)  t (min) = 6.0  2.664
+D_cloud (km)  t (min) = 7.0  3.007
+D_cloud (km)  t (min) = 8.0  3.341
+D_cloud (km)  t (min) = 9.0  3.665
+D_cloud (km)  t (min) = 10.0  3.982
+Nuclear Observables Output File
+Yield (kt)             20.0
+HOB (m)                400.0
+Alt (km)               0.0
+SHOB (m/kT^(1/3))      147.361
+SHOB regime            5
+R_t_min (m)            90.922
+t_min_phi (s)          0.012
+P_min (kt/s)           0.880
+P_min (W)              3.682e+12
+lambdamax_tmin (nm)    580.000R_breakaway (m)        111.127
+t_break_phi (s)        0.020
+Pbreakaway (kt/s)      1.314
+Pbreakaway (W)         3.682e+12
+P2_max (kt/s)          20.848
+P2_max (W)             8.723e+13
+t2_max (s)             0.142
+R_T2_phi (m)           244.010
+lambdamax_t2max (nm)   362.500P_T2 (kt/s)            41.534
+P_T2 (W)               1.738e+14
+Thermal Partition (f)  0.350
+Shock Partition        0.500
+Blast Yield (kt)       11.111
+Thermal Yield (kt)     7.778
+Initial Rad Yield (kt) 1.111
+Delayed Rad Yield (kt) 2.222
+Y_check (kt)           20.000
+H_fallout (m)          181.844
+H_sfc (m)              289.574
+H_mls (m)              661.884
+H_cs (km)              25.125
+dH_ct (km) >= 2 kt 1.110
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.132
+D_cloud (km)  t (min) = 3.0  1.566
+D_cloud (km)  t (min) = 4.0  1.971
+D_cloud (km)  t (min) = 5.0  2.357
+D_cloud (km)  t (min) = 6.0  2.727
+D_cloud (km)  t (min) = 7.0  3.085
+D_cloud (km)  t (min) = 8.0  3.433
+D_cloud (km)  t (min) = 9.0  3.772
+D_cloud (km)  t (min) = 10.0  4.104
+Nuclear Observables Output File
+Yield (kt)             10.0
+HOB (m)                400.0
+Alt (km)               0.0
+SHOB (m/kT^(1/3))      185.664
+SHOB regime            5
+R_t_min (m)            68.906
+t_min_phi (s)          0.009
+P_min (kt/s)           0.505
+P_min (W)              2.115e+12
+lambdamax_tmin (nm)    580.000R_breakaway (m)        84.219
+t_break_phi (s)        0.014
+Pbreakaway (kt/s)      0.755
+Pbreakaway (W)         2.115e+12
+P2_max (kt/s)          13.850
+P2_max (W)             5.795e+13
+t2_max (s)             0.105
+R_T2_phi (m)           188.027
+lambdamax_t2max (nm)   362.500P_T2 (kt/s)            24.662
+P_T2 (W)               1.032e+14
+Thermal Partition (f)  0.350
+Shock Partition        0.500
+Blast Yield (kt)       5.556
+Thermal Yield (kt)     3.889
+Initial Rad Yield (kt) 0.556
+Delayed Rad Yield (kt) 1.111
+Y_check (kt)           10.000
+H_fallout (m)          137.812
+H_sfc (m)              229.835
+H_mls (m)              525.337
+H_cs (km)              15.125
+dH_ct (km) >= 2 kt 0.966
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.066
+D_cloud (km)  t (min) = 3.0  1.425
+D_cloud (km)  t (min) = 4.0  1.750
+D_cloud (km)  t (min) = 5.0  2.052
+D_cloud (km)  t (min) = 6.0  2.337
+D_cloud (km)  t (min) = 7.0  2.609
+D_cloud (km)  t (min) = 8.0  2.871
+D_cloud (km)  t (min) = 9.0  3.123
+D_cloud (km)  t (min) = 10.0  3.367
+Nuclear Observables Output File
+Yield (kt)             10.0
+HOB (m)                24000.0
+Alt (km)               24.0
+SHOB (m/kT^(1/3))      11139.813
+SHOB regime            5
+R_t_min (m)            68.906
+t_min_phi (s)          0.002
+P_min (kt/s)           0.505
+P_min (W)              2.115e+12
+lambdamax_tmin (nm)    580.000R_breakaway (m)        84.219
+t_break_phi (s)        0.003
+Pbreakaway (kt/s)      0.755
+Pbreakaway (W)         2.115e+12
+P2_max (kt/s)          53.425
+P2_max (W)             2.235e+14
+t2_max (s)             0.036
+R_T2_phi (m)           222.424
+lambdamax_t2max (nm)   362.500P_T2 (kt/s)            34.511
+P_T2 (W)               1.444e+14
+Thermal Partition (f)  0.379
+Shock Partition        0.471
+Blast Yield (kt)       5.236
+Thermal Yield (kt)     4.208
+Initial Rad Yield (kt) 0.556
+Delayed Rad Yield (kt) 1.111
+Y_check (kt)           10.000
+H_fallout (m)          137.812
+H_sfc (m)              229.835
+H_mls (m)              525.337
+H_cs (km)              22.615
+dH_ct (km) >= 2 kt 0.966
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.066
+D_cloud (km)  t (min) = 3.0  1.425
+D_cloud (km)  t (min) = 4.0  1.750
+D_cloud (km)  t (min) = 5.0  2.052
+D_cloud (km)  t (min) = 6.0  2.337
+D_cloud (km)  t (min) = 7.0  2.609
+D_cloud (km)  t (min) = 8.0  2.871
+D_cloud (km)  t (min) = 9.0  3.123
+D_cloud (km)  t (min) = 10.0  3.367
+Nuclear Observables Output File
+Yield (kt)             10.0
+HOB (m)                4000.0
+Alt (km)               4.0
+SHOB (m/kT^(1/3))      1856.636
+SHOB regime            5
+R_t_min (m)            68.906
+t_min_phi (s)          0.007
+P_min (kt/s)           0.505
+P_min (W)              2.115e+12
+lambdamax_tmin (nm)    580.000R_breakaway (m)        84.219
+t_break_phi (s)        0.011
+Pbreakaway (kt/s)      0.755
+Pbreakaway (W)         2.115e+12
+P2_max (kt/s)          17.345
+P2_max (W)             7.257e+13
+t2_max (s)             0.087
+R_T2_phi (m)           193.366
+lambdamax_t2max (nm)   362.500P_T2 (kt/s)            26.083
+P_T2 (W)               1.091e+14
+Thermal Partition (f)  0.350
+Shock Partition        0.500
+Blast Yield (kt)       5.556
+Thermal Yield (kt)     3.889
+Initial Rad Yield (kt) 0.556
+Delayed Rad Yield (kt) 1.111
+Y_check (kt)           10.000
+H_fallout (m)          137.812
+H_sfc (m)              229.835
+H_mls (m)              525.337
+H_cs (km)              18.505
+dH_ct (km) >= 2 kt 0.966
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.066
+D_cloud (km)  t (min) = 3.0  1.425
+D_cloud (km)  t (min) = 4.0  1.750
+D_cloud (km)  t (min) = 5.0  2.052
+D_cloud (km)  t (min) = 6.0  2.337
+D_cloud (km)  t (min) = 7.0  2.609
+D_cloud (km)  t (min) = 8.0  2.871
+D_cloud (km)  t (min) = 9.0  3.123
+D_cloud (km)  t (min) = 10.0  3.367
+Nuclear Observables Output File
+Yield (kt)             10.0
+HOB (m)                8000.0
+Alt (km)               8.0
+SHOB (m/kT^(1/3))      3713.271
+SHOB regime            5
+R_t_min (m)            68.906
+t_min_phi (s)          0.005
+P_min (kt/s)           0.505
+P_min (W)              2.115e+12
+lambdamax_tmin (nm)    580.000R_breakaway (m)        84.219
+t_break_phi (s)        0.009
+Pbreakaway (kt/s)      0.755
+Pbreakaway (W)         2.115e+12
+P2_max (kt/s)          21.721
+P2_max (W)             9.088e+13
+t2_max (s)             0.073
+R_T2_phi (m)           198.857
+lambdamax_t2max (nm)   362.500P_T2 (kt/s)            27.585
+P_T2 (W)               1.154e+14
+Thermal Partition (f)  0.360
+Shock Partition        0.490
+Blast Yield (kt)       5.444
+Thermal Yield (kt)     4.000
+Initial Rad Yield (kt) 0.556
+Delayed Rad Yield (kt) 1.111
+Y_check (kt)           10.000
+H_fallout (m)          137.812
+H_sfc (m)              229.835
+H_mls (m)              525.337
+H_cs (km)              19.906
+dH_ct (km) >= 2 kt 0.966
+D_cloud (km)  t (min) = 1.0  0.650
+D_cloud (km)  t (min) = 2.0  1.066
+D_cloud (km)  t (min) = 3.0  1.425
+D_cloud (km)  t (min) = 4.0  1.750
+D_cloud (km)  t (min) = 5.0  2.052
+D_cloud (km)  t (min) = 6.0  2.337
+D_cloud (km)  t (min) = 7.0  2.609
+D_cloud (km)  t (min) = 8.0  2.871
+D_cloud (km)  t (min) = 9.0  3.123
+D_cloud (km)  t (min) = 10.0  3.367
